@@ -1,0 +1,19 @@
+[project]
+name = "scsh"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "SupainNandy", email = "159112073+SupainNandy@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "langchain>=1.5.2",
+]
+
+[project.scripts]
+scsh = "scsh:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
