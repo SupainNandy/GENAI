@@ -96,37 +96,37 @@ Do not force movie-specific fields into unrelated content.
 
 OUTPUT FORMAT:
 
-CONTENT TYPE:
+### Content type
 [Identified content type]
 
-TITLE:
+### Title
 [Main title or name]
 
-QUICK SUMMARY:
+### Quick summary
 [Write a meaningful 2-3 sentence summary]
 
-EXTRACTED INFORMATION:
+### Extracted information
 [Present relevant information using clear headings
 and bullet points]
 
-IMPORTANT ENTITIES:
+### Important entities
 [List important people, organizations, places, and other entities]
 
-KEY POINTS:
+### Key points
 - [Important point 1]
 - [Important point 2]
 
-KEYWORDS:
+### Keywords
 [Comma-separated relevant keywords]
 
-MISSING INFORMATION:
+### Missing information
 [List relevant details that were not provided]
 
-CONFIDENCE:
+### Confidence
 [High / Medium / Low]
 
 IMPORTANT:
-- Return plain text only.
+- Return Markdown text only.
 - Do not return JSON, XML, or code.
 - Do not include unnecessary explanations.
 - Use clean headings and bullet points.
@@ -164,7 +164,7 @@ if st.button("Analyze Paragraph", type="primary", width="stretch"):
             response = model.invoke(finaPrompt)
 
         st.subheader("Analysis Result")
-        st.text(response.content)
+        st.markdown(response.content)
         st.download_button(
             "Download Result (.txt)",
             data=response.content,
